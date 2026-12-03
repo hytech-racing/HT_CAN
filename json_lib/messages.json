@@ -3236,5 +3236,63 @@
         "start_bit": 32
       }
     ]
+  },
+    {
+    "name": "VCF_STARTUP_CHECKS",
+    "id": "0x6E0",
+    "is_extended": false,
+    "dlc": 1,
+    "description": "VCF startup sensor check results: 1 = pass, 0 = fail",
+    "signals": [
+      {
+        "name": "startup_fl_load_cell_ok",
+        "start_bit": 0
+      },
+      {
+        "name": "startup_fr_load_cell_ok",
+        "start_bit": 1
+      },
+      {
+        "name": "startup_fl_sus_pot_ok",
+        "start_bit": 2
+      },
+      {
+        "name": "startup_fr_sus_pot_ok",
+        "start_bit": 3
+      },
+      {
+        "name": "startup_front_brake_pressure_ok",
+        "start_bit": 4
+      },
+      {
+        "name": "startup_rear_brake_pressure_ok",
+        "start_bit": 5
+      }
+    ]
+  },
+  {
+    "name": "VCR_STARTUP_CHECKS",
+    "id": "0x6E1",
+    "is_extended": false,
+    "dlc": 1,
+    "description": "VCR startup sensor check results: 1 = pass, 0 = fail",
+    "signals": [
+      {
+        "name": "startup_rl_load_cell_ok",
+        "start_bit": 0
+      },
+      {
+        "name": "startup_rr_load_cell_ok",
+        "start_bit": 1
+      },
+      {
+        "name": "startup_rl_sus_pot_ok",
+        "start_bit": 2
+      },
+      {
+        "name": "startup_rr_sus_pot_ok",
+        "start_bit": 3
+      }
+    ]
   }
 ]

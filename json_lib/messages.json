@@ -3238,11 +3238,11 @@
     ]
   },
     {
-    "name": "VCF_STARTUP_CHECKS",
+    "name": "FRONT_STARTUP_CHECKS",
     "id": "0x6E0",
     "is_extended": false,
     "dlc": 1,
-    "description": "VCF startup sensor check results: 1 = pass, 0 = fail",
+    "description": "Front (VCF) startup sensor check results: 1 = pass, 0 = fail",
     "signals": [
       {
         "name": "startup_fl_load_cell_ok",
@@ -3261,21 +3261,21 @@
         "start_bit": 3
       },
       {
-        "name": "startup_front_brake_pressure_ok",
+        "name": "startup_front_brake_fluid_pressure_ok",
         "start_bit": 4
       },
       {
-        "name": "startup_rear_brake_pressure_ok",
+        "name": "startup_rear_brake_fluid_pressure_ok",
         "start_bit": 5
       }
     ]
   },
   {
-    "name": "VCR_STARTUP_CHECKS",
+    "name": "REAR_STARTUP_CHECKS",
     "id": "0x6E1",
     "is_extended": false,
     "dlc": 1,
-    "description": "VCR startup sensor check results: 1 = pass, 0 = fail",
+    "description": "Rear (VCR) startup sensor check results: 1 = pass, 0 = fail",
     "signals": [
       {
         "name": "startup_rl_load_cell_ok",

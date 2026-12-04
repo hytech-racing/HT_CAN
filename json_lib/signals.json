@@ -9047,7 +9047,7 @@
     "enum": null,
     "description": "Front-right suspension pot startup check: 1 = pass, 0 = fail"
   },
-  "startup_front_brake_pressure_ok": {
+  "startup_front_brake_fluid_pressure_ok": {
     "length": 1,
     "is_signed": false,
     "is_float": false,
@@ -9058,9 +9058,9 @@
     "min": 0,
     "max": 1,
     "enum": null,
-    "description": "Front brake pressure startup check: 1 = pass, 0 = fail"
+    "description": "Front brake fluid pressure startup check: 1 = pass, 0 = fail"
   },
-  "startup_rear_brake_pressure_ok": {
+  "startup_rear_brake_fluid_pressure_ok": {
     "length": 1,
     "is_signed": false,
     "is_float": false,
@@ -9071,7 +9071,7 @@
     "min": 0,
     "max": 1,
     "enum": null,
-    "description": "Rear brake pressure startup check: 1 = pass, 0 = fail"
+    "description": "Rear brake fluid pressure startup check: 1 = pass, 0 = fail"
   },
   "startup_rl_load_cell_ok": {
     "length": 1,

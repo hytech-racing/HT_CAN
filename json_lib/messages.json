@@ -3236,5 +3236,228 @@
         "start_bit": 32
       }
     ]
+  },
+  {
+    "name": "IMD_INFO_GENERAL",
+    "id": "0x18FF01F4",
+    "is_extended": true,
+    "dlc": 8,
+    "description": "iso175 PGN_Info_General (PGN 65281), sent every 100 ms by default",
+    "signals": [
+      {
+        "name": "imd_r_iso_corrected",
+        "start_bit": 0
+      },
+      {
+        "name": "imd_r_iso_status",
+        "start_bit": 16
+      },
+      {
+        "name": "imd_iso_meas_counter",
+        "start_bit": 24
+      },
+      {
+        "name": "imd_device_error",
+        "start_bit": 32
+      },
+      {
+        "name": "imd_hv_pos_conn_failure",
+        "start_bit": 33
+      },
+      {
+        "name": "imd_hv_neg_conn_failure",
+        "start_bit": 34
+      },
+      {
+        "name": "imd_earth_conn_failure",
+        "start_bit": 35
+      },
+      {
+        "name": "imd_iso_alarm",
+        "start_bit": 36
+      },
+      {
+        "name": "imd_iso_warning",
+        "start_bit": 37
+      },
+      {
+        "name": "imd_iso_outdated",
+        "start_bit": 38
+      },
+      {
+        "name": "imd_unbalance_alarm",
+        "start_bit": 39
+      },
+      {
+        "name": "imd_undervoltage_alarm",
+        "start_bit": 40
+      },
+      {
+        "name": "imd_unsafe_to_start",
+        "start_bit": 41
+      },
+      {
+        "name": "imd_earthlift_open",
+        "start_bit": 42
+      },
+      {
+        "name": "imd_device_activity",
+        "start_bit": 48
+      }
+    ]
+  },
+  {
+    "name": "IMD_INFO_ISOLATION_DETAIL",
+    "id": "0x18FF02F4",
+    "is_extended": true,
+    "dlc": 8,
+    "description": "iso175 PGN_Info_IsolationDetail (PGN 65282), deactivated by default",
+    "signals": [
+      {
+        "name": "imd_r_iso_neg",
+        "start_bit": 0
+      },
+      {
+        "name": "imd_r_iso_pos",
+        "start_bit": 16
+      },
+      {
+        "name": "imd_r_iso_original",
+        "start_bit": 32
+      },
+      {
+        "name": "imd_iso_detail_meas_counter",
+        "start_bit": 48
+      },
+      {
+        "name": "imd_iso_quality",
+        "start_bit": 56
+      }
+    ]
+  },
+  {
+    "name": "IMD_INFO_VOLTAGE",
+    "id": "0x18FF03F4",
+    "is_extended": true,
+    "dlc": 8,
+    "description": "iso175 PGN_Info_Voltage (PGN 65283), deactivated by default",
+    "signals": [
+      {
+        "name": "imd_hv_system_voltage",
+        "start_bit": 0
+      },
+      {
+        "name": "imd_hv_neg_to_earth_voltage",
+        "start_bit": 16
+      },
+      {
+        "name": "imd_hv_pos_to_earth_voltage",
+        "start_bit": 32
+      },
+      {
+        "name": "imd_voltage_meas_counter",
+        "start_bit": 48
+      }
+    ]
+  },
+  {
+    "name": "IMD_INFO_IT_SYSTEM",
+    "id": "0x18FF04F4",
+    "is_extended": true,
+    "dlc": 8,
+    "description": "iso175 PGN_Info_IT-System (PGN 65284), deactivated by default",
+    "signals": [
+      {
+        "name": "imd_capacity",
+        "start_bit": 0
+      },
+      {
+        "name": "imd_capacity_meas_counter",
+        "start_bit": 16
+      },
+      {
+        "name": "imd_unbalance",
+        "start_bit": 24
+      },
+      {
+        "name": "imd_unbalance_meas_counter",
+        "start_bit": 32
+      }
+    ]
+  },
+  {
+    "name": "IMD_READ_PGN_INFO",
+    "id": "0x18EAFF17",
+    "is_extended": true,
+    "dlc": 3,
+    "description": "J1939 request (ACU -> iso175): ask the iso175 to send one PGN_Info_* message",
+    "signals": [
+      {
+        "name": "imd_requested_pgn",
+        "start_bit": 0
+      }
+    ]
+  },
+  {
+    "name": "IMD_REQUEST",
+    "id": "0x18EFF417",
+    "is_extended": true,
+    "dlc": 3,
+    "description": "iso175 PGN_Request (ACU 0x17 -> iso175 0xF4): control / SET / GET command. GET is sent with length 1, control with length 2",
+    "signals": [
+      {
+        "name": "imd_request_index",
+        "start_bit": 0
+      },
+      {
+        "name": "imd_request_data1",
+        "start_bit": 8
+      },
+      {
+        "name": "imd_request_data2",
+        "start_bit": 16
+      }
+    ]
+  },
+  {
+    "name": "IMD_RESPONSE",
+    "id": "0x18EF17F4",
+    "is_extended": true,
+    "dlc": 8,
+    "description": "iso175 PGN_Request response (iso175 0xF4 -> ACU 0x17). Index 0xFF = error message",
+    "signals": [
+      {
+        "name": "imd_response_index",
+        "start_bit": 0
+      },
+      {
+        "name": "imd_response_data1",
+        "start_bit": 8
+      },
+      {
+        "name": "imd_response_data2",
+        "start_bit": 16
+      },
+      {
+        "name": "imd_response_data3",
+        "start_bit": 24
+      },
+      {
+        "name": "imd_response_data4",
+        "start_bit": 32
+      },
+      {
+        "name": "imd_response_data5",
+        "start_bit": 40
+      },
+      {
+        "name": "imd_response_data6",
+        "start_bit": 48
+      },
+      {
+        "name": "imd_response_data7",
+        "start_bit": 56
+      }
+    ]
   }
 ]

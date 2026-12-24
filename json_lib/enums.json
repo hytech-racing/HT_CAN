@@ -132,5 +132,16 @@
     "3": "ACCEL",
     "4": "SKIDPAD",
     "5": "AUTOX"
+  },
+  "imd_r_iso_statusE": {
+    "252": "ESTIMATED_DURING_STARTUP",
+    "253": "FIRST_MEASURED_DURING_STARTUP",
+    "254": "NORMAL_OPERATION",
+    "255": "SNV"
+  },
+  "imd_device_activityE": {
+    "0": "INITIALIZATION",
+    "1": "NORMAL_OPERATION",
+    "2": "SELF_TEST"
   }
 }

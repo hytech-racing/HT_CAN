@@ -2856,5 +2856,373 @@
         "start_bit": 32
       }
     ]
+  },
+  {
+    "name": "VCF_DATA",
+    "id": "0x020",
+    "is_extended": false,
+    "is_fd": true,
+    "dlc": 64,
+    "description": "CAN FD. All VCF rev 4 sensor data on TELEM at 250 Hz: pedals, steering, front suspension, strain gauges, track sensors, EBS, dash inputs, shutdown voltages. Bits 432-511 spare.",
+    "signals": [
+      {
+        "name": "accel_implausible",
+        "start_bit": 0
+      },
+      {
+        "name": "brake_implausible",
+        "start_bit": 1
+      },
+      {
+        "name": "brake_pedal_active",
+        "start_bit": 2
+      },
+      {
+        "name": "accel_pedal_active",
+        "start_bit": 3
+      },
+      {
+        "name": "mechanical_brake_active",
+        "start_bit": 4
+      },
+      {
+        "name": "brake_accel_implausibility",
+        "start_bit": 5
+      },
+      {
+        "name": "implaus_exceeded_max_duration",
+        "start_bit": 6
+      },
+      {
+        "name": "accel_pedal",
+        "start_bit": 8
+      },
+      {
+        "name": "brake_pedal",
+        "start_bit": 24
+      },
+      {
+        "name": "steering_analog_oor",
+        "start_bit": 40
+      },
+      {
+        "name": "steering_analog_raw",
+        "start_bit": 41
+      },
+      {
+        "name": "steering_both_sensors_fail",
+        "start_bit": 53
+      },
+      {
+        "name": "steering_digital_oor",
+        "start_bit": 54
+      },
+      {
+        "name": "steering_digital_raw",
+        "start_bit": 55
+      },
+      {
+        "name": "steering_dtheta_exceeded_analog",
+        "start_bit": 69
+      },
+      {
+        "name": "steering_dtheta_exceeded_digital",
+        "start_bit": 70
+      },
+      {
+        "name": "steering_interface_sensor_error",
+        "start_bit": 71
+      },
+      {
+        "name": "steering_output_steering_angle",
+        "start_bit": 72
+      },
+      {
+        "name": "steering_sensor_disagreement",
+        "start_bit": 89
+      },
+      {
+        "name": "fl_load_cell",
+        "start_bit": 96
+      },
+      {
+        "name": "fl_shock_pot",
+        "start_bit": 112
+      },
+      {
+        "name": "fr_load_cell",
+        "start_bit": 128
+      },
+      {
+        "name": "fr_shock_pot",
+        "start_bit": 144
+      },
+      {
+        "name": "front_strain_gauge_1",
+        "start_bit": 160
+      },
+      {
+        "name": "front_strain_gauge_2",
+        "start_bit": 172
+      },
+      {
+        "name": "front_strain_gauge_3",
+        "start_bit": 184
+      },
+      {
+        "name": "front_strain_gauge_4",
+        "start_bit": 196
+      },
+      {
+        "name": "front_strain_gauge_5",
+        "start_bit": 208
+      },
+      {
+        "name": "track_dist_1",
+        "start_bit": 224
+      },
+      {
+        "name": "track_dist_2",
+        "start_bit": 240
+      },
+      {
+        "name": "track_temp",
+        "start_bit": 256
+      },
+      {
+        "name": "ebs_air_pressure_1",
+        "start_bit": 272
+      },
+      {
+        "name": "ebs_air_pressure_2",
+        "start_bit": 280
+      },
+      {
+        "name": "ebs_engaged",
+        "start_bit": 288
+      },
+      {
+        "name": "ebs_pressure_ok",
+        "start_bit": 289
+      },
+      {
+        "name": "ebs_supervisor_ok",
+        "start_bit": 290
+      },
+      {
+        "name": "ebs_solenoid_1_on",
+        "start_bit": 291
+      },
+      {
+        "name": "ebs_solenoid_2_on",
+        "start_bit": 292
+      },
+      {
+        "name": "led_dimmer_button",
+        "start_bit": 296
+      },
+      {
+        "name": "preset_button",
+        "start_bit": 297
+      },
+      {
+        "name": "motor_controller_cycle_button",
+        "start_bit": 298
+      },
+      {
+        "name": "mode_button",
+        "start_bit": 299
+      },
+      {
+        "name": "start_button",
+        "start_bit": 300
+      },
+      {
+        "name": "data_button_is_pressed",
+        "start_bit": 301
+      },
+      {
+        "name": "left_shifter_button",
+        "start_bit": 302
+      },
+      {
+        "name": "right_shifter_button",
+        "start_bit": 303
+      },
+      {
+        "name": "dash_dial_mode",
+        "start_bit": 304
+      },
+      {
+        "name": "dim_button",
+        "start_bit": 312
+      },
+      {
+        "name": "shdn_a_voltage",
+        "start_bit": 320
+      },
+      {
+        "name": "shdn_b_voltage",
+        "start_bit": 336
+      },
+      {
+        "name": "shdn_d_voltage",
+        "start_bit": 352
+      },
+      {
+        "name": "shdn_e_voltage",
+        "start_bit": 368
+      },
+      {
+        "name": "shdn_f_voltage",
+        "start_bit": 384
+      },
+      {
+        "name": "shdn_g_voltage",
+        "start_bit": 400
+      },
+      {
+        "name": "shdn_h_voltage",
+        "start_bit": 416
+      }
+    ]
+  },
+  {
+    "name": "VCF_IR_TEMPS",
+    "id": "0x700",
+    "is_extended": false,
+    "is_fd": true,
+    "dlc": 64,
+    "description": "CAN FD. Front left (bytes 0-31) and front right (bytes 32-63) brake rotor IR temps, 16 channels each, big endian in the same byte order as the sensor frames.",
+    "signals": [
+      {
+        "name": "fl_ir_temp_channel_1",
+        "start_bit": 0
+      },
+      {
+        "name": "fl_ir_temp_channel_2",
+        "start_bit": 16
+      },
+      {
+        "name": "fl_ir_temp_channel_3",
+        "start_bit": 32
+      },
+      {
+        "name": "fl_ir_temp_channel_4",
+        "start_bit": 48
+      },
+      {
+        "name": "fl_ir_temp_channel_5",
+        "start_bit": 64
+      },
+      {
+        "name": "fl_ir_temp_channel_6",
+        "start_bit": 80
+      },
+      {
+        "name": "fl_ir_temp_channel_7",
+        "start_bit": 96
+      },
+      {
+        "name": "fl_ir_temp_channel_8",
+        "start_bit": 112
+      },
+      {
+        "name": "fl_ir_temp_channel_9",
+        "start_bit": 128
+      },
+      {
+        "name": "fl_ir_temp_channel_10",
+        "start_bit": 144
+      },
+      {
+        "name": "fl_ir_temp_channel_11",
+        "start_bit": 160
+      },
+      {
+        "name": "fl_ir_temp_channel_12",
+        "start_bit": 176
+      },
+      {
+        "name": "fl_ir_temp_channel_13",
+        "start_bit": 192
+      },
+      {
+        "name": "fl_ir_temp_channel_14",
+        "start_bit": 208
+      },
+      {
+        "name": "fl_ir_temp_channel_15",
+        "start_bit": 224
+      },
+      {
+        "name": "fl_ir_temp_channel_16",
+        "start_bit": 240
+      },
+      {
+        "name": "fr_ir_temp_channel_1",
+        "start_bit": 256
+      },
+      {
+        "name": "fr_ir_temp_channel_2",
+        "start_bit": 272
+      },
+      {
+        "name": "fr_ir_temp_channel_3",
+        "start_bit": 288
+      },
+      {
+        "name": "fr_ir_temp_channel_4",
+        "start_bit": 304
+      },
+      {
+        "name": "fr_ir_temp_channel_5",
+        "start_bit": 320
+      },
+      {
+        "name": "fr_ir_temp_channel_6",
+        "start_bit": 336
+      },
+      {
+        "name": "fr_ir_temp_channel_7",
+        "start_bit": 352
+      },
+      {
+        "name": "fr_ir_temp_channel_8",
+        "start_bit": 368
+      },
+      {
+        "name": "fr_ir_temp_channel_9",
+        "start_bit": 384
+      },
+      {
+        "name": "fr_ir_temp_channel_10",
+        "start_bit": 400
+      },
+      {
+        "name": "fr_ir_temp_channel_11",
+        "start_bit": 416
+      },
+      {
+        "name": "fr_ir_temp_channel_12",
+        "start_bit": 432
+      },
+      {
+        "name": "fr_ir_temp_channel_13",
+        "start_bit": 448
+      },
+      {
+        "name": "fr_ir_temp_channel_14",
+        "start_bit": 464
+      },
+      {
+        "name": "fr_ir_temp_channel_15",
+        "start_bit": 480
+      },
+      {
+        "name": "fr_ir_temp_channel_16",
+        "start_bit": 496
+      }
+    ]
   }
 ]

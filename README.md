@@ -13,10 +13,11 @@ HyTech's CAN network definition. Every push builds a release with the generated 
 ## Adding or Changing a Message
 
 1. Add the signals to `json_lib/signals.json`.
-2. Add the message to `json_lib/messages.json`, referencing those signals by name. CAN IDs must be unique.
+2. Add the message to `json_lib/messages.json`, referencing those signals by name. CAN IDs must be unique, must not collide with an ID in `imported_dbcs/`, and messages must stay in arbitration priority order (lowest ID first; an extended ID sorts by its top 11 bits). `check_messages.py --fix` sorts the file for you.
 3. Check it locally:
    ```
    pip install cantools==40.2.2
+   python conversion_scripts/check_messages.py
    python conversion_scripts/json_to_dbc.py
    ```
 4. Push. CI creates a release named `<branch>-<run number>`.

@@ -6,6 +6,14 @@ from cantools.database.can.attribute import Attribute
 from cantools.database.can.attribute_definition import AttributeDefinition
 
 
+def join_description(description):
+    """A description can be one string, or a list of strings (to split a long description over several lines in the
+    JSON). A list is joined with spaces, so the DBC comment is still a single line."""
+    if isinstance(description, list):
+        return " ".join(part.strip() for part in description)
+    return description or ""
+
+
 # Load Enums and convert JSON string keys to integer keys for cantools
 with open("json_lib/enums.json", "r") as f:
     raw_enums = json.load(f)
@@ -115,7 +123,7 @@ for msg in messages_data:
                 minimum=final_min,
                 maximum=final_max,
                 unit=sig_prop.get("unit", ""),
-                comment=sig_prop.get("description", ""),
+                comment=join_description(sig_prop.get("description")),
             )
         )
 
@@ -147,7 +155,7 @@ for msg in messages_data:
             is_fd=msg.get("is_fd", False),
             senders=msg.get("senders", ["ECU"]),
             signals=msg_signals,
-            comment=msg.get("description", ""),
+            comment=join_description(msg.get("description")),
         )
     )
 
